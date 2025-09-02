@@ -1,0 +1,11 @@
+Name,Age,Salary,Department,Join_Date
+Alice,25,50000,HR,2020-01-10
+Bob,,54000,Finance,2019-03-15
+Charlie,30,,IT,N/A
+David,22,58000,,2021-06-01
+,29,60000,IT,2020-12-12
+Eve,40,missing,Finance,missing
+Frank,,62000,Finance,2018-07-23
+Grace,35,70000,HR,2019-11-30
+Heidi,28,,IT,2020-09-09
+Ivan,unknown,72000,Finance,2017-05-20
